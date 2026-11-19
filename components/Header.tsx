@@ -61,6 +61,13 @@ export default function Header() {
             計算機
           </Link>
           <Link
+            href="/convenience-store"
+            className="whitespace-nowrap py-3 transition-colors hover:text-signal-hover md:py-0"
+            onClick={() => setIsMenuOpen(false)}
+          >
+            超商速查表
+          </Link>
+          <Link
             href="/products"
             className="whitespace-nowrap py-3 transition-colors hover:text-signal-hover md:py-0"
             onClick={() => setIsMenuOpen(false)}
