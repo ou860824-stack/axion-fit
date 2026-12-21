@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { posts } from "@/lib/content";
 
-const baseUrl = "https://axion-fit.netlify.app";
+const baseUrl = "https://axionfittw.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [

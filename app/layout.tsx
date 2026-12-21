@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://axionfittw.com"),
   title: "Axion Fit｜用數據吃出身材",
   description:
     "Axion Fit 提供巨量營養素追蹤工具與實證健身知識，用數字取代猜測，幫助你精準管理飲食與訓練。",
