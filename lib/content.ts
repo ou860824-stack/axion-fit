@@ -1,4 +1,5 @@
 import { articleAdditions, migratedPosts } from "./migrated-content";
+import { newPosts } from "./new-posts";
 
 export type MacroSplit = { p: number; c: number; f: number }; // % of calories
 
@@ -573,6 +574,7 @@ export const posts: Post[] = [
       : post;
   }),
   ...migratedPosts,
+  ...newPosts,
 ];
 
 function articleBlockToText(block: ArticleBlock): string {
